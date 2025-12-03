@@ -1,0 +1,9 @@
+# No external dependencies required
+# Python 3.6+ standard library only
+# 
+# This project uses only Python built-in modules:
+# - sys
+# - os
+# - any() built-in function
+# - string methods (islower, isupper, isdigit)
+
